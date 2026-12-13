@@ -1,5 +1,5 @@
-# Lingkungan Python & Versi Paket untuk Reproduksi Analisis Deret Waktu
-# Python version: 3.12.x
+# Lingkungan Python & Versi Paket untuk Reproduksi Analisis Deret Waktu yang digunakan penulis
+# Python version: 3.14.0
 # Random Seed: RANDOM_SEED = 42
 
 pandas==2.1.4
