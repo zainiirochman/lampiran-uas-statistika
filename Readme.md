@@ -64,3 +64,8 @@ Dataset disimpan dalam format CSV UTF-8 (`wikimedia_python_pageviews_2025.csv`) 
      python3 scripts/analisis_deret_waktu.py
      ```
      akan membaca `data/wikimedia_python_pageviews_2025.csv` (atau tambahkan `--refresh` untuk menarik ulang dari API Wikimedia) dan menghasilkan nilai identik di `outputs/hasil_analisis.json` serta 5 grafik 300 dpi di `figures/`.
+   - Menjalankan ulang script:
+     ```bash
+     python3 scripts/validasi_proyeksi_jan2026.py
+     ```
+     mengakses data 2026 dari API dan menjalankan validasi proyeksi 14 hari terhadap data aktual 1 - 14 Januari 2026
