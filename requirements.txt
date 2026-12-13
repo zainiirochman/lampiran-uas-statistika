@@ -1,0 +1,12 @@
+# Lingkungan Python & Versi Paket untuk Reproduksi Analisis Deret Waktu
+# Python version: 3.12.x
+# Random Seed: RANDOM_SEED = 42
+
+pandas==2.1.4
+numpy==1.26.4
+scipy==1.11.4
+statsmodels==0.15.0
+matplotlib==3.8
+seaborn==0.13.2
+openpyxl==3.1.2
+requests==2.31.0

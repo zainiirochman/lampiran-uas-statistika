@@ -1,0 +1,24 @@
+{
+  "n": 14,
+  "mape": 21.86,
+  "rmse": 1960.45,
+  "mae": 1307.86,
+  "bias": 1166.7,
+  "t": 2.67,
+  "p": 0.0193,
+  "cakupan_persen": 71.4,
+  "n_dalam_ci": 10,
+  "mape_hari_1_7": 11.73,
+  "mape_hari_8_dst": 32.0,
+  "mape_hari_kerja": 23.22,
+  "mape_akhir_pekan": 18.48,
+  "tanggal_di_atas_ci": [
+    8,
+    9,
+    11,
+    12
+  ],
+  "tanggal_di_bawah_ci": [],
+  "mape_data_uji_sarima": 8.96,
+  "kurtosis_berlebih": 43.331
+}

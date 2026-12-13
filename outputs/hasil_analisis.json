@@ -1,0 +1,712 @@
+{
+  "metadata": {
+    "random_seed": 42,
+    "source_mode": "local_cached_csv",
+    "api_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Python_(programming_language)/daily/20250101/20251231",
+    "n_raw": 365,
+    "n_missing_raw": 0,
+    "n_duplicates": 0,
+    "n_after_asfreq": 365,
+    "n_missing_after_asfreq": 0,
+    "train_size": 292,
+    "train_start": "2025-01-01",
+    "train_end": "2025-10-19",
+    "test_size": 73,
+    "test_start": "2025-10-20",
+    "test_end": "2025-12-31"
+  },
+  "descriptive": {
+    "n": 365,
+    "start_date": "2025-01-01",
+    "end_date": "2025-12-31",
+    "mean": 4041.47,
+    "std": 1033.9,
+    "min": 2362,
+    "min_date": "2025-07-06",
+    "q1": 3408.0,
+    "median": 4011.0,
+    "q3": 4498.0,
+    "iqr": 1090.0,
+    "max": 15718,
+    "max_date": "2025-06-06",
+    "skewness": 4.168,
+    "kurtosis_excess": 43.331,
+    "iqr_upper_fence": 6133.0,
+    "iqr_lower_fence": 1773.0,
+    "outliers_iqr": [
+      {
+        "date": "2025-02-05",
+        "views": 6140,
+        "z_score": 2.03
+      },
+      {
+        "date": "2025-06-06",
+        "views": 15718,
+        "z_score": 11.29
+      },
+      {
+        "date": "2025-06-07",
+        "views": 7883,
+        "z_score": 3.72
+      }
+    ]
+  },
+  "weekday_profile": [
+    {
+      "hari": "Senin",
+      "n": 52,
+      "mean": 4293.5,
+      "std": 595.3,
+      "median": 4179.0,
+      "min": 3408,
+      "max": 5742
+    },
+    {
+      "hari": "Selasa",
+      "n": 52,
+      "mean": 4511.46,
+      "std": 632.85,
+      "median": 4396.5,
+      "min": 3293,
+      "max": 6110
+    },
+    {
+      "hari": "Rabu",
+      "n": 53,
+      "mean": 4441.68,
+      "std": 660.6,
+      "median": 4328.0,
+      "min": 3074,
+      "max": 6140
+    },
+    {
+      "hari": "Kamis",
+      "n": 52,
+      "mean": 4408.69,
+      "std": 698.46,
+      "median": 4217.0,
+      "min": 3130,
+      "max": 6036
+    },
+    {
+      "hari": "Jumat",
+      "n": 52,
+      "mean": 4297.58,
+      "std": 1710.73,
+      "median": 4057.0,
+      "min": 3008,
+      "max": 15718
+    },
+    {
+      "hari": "Sabtu",
+      "n": 52,
+      "mean": 3203.96,
+      "std": 778.22,
+      "median": 3024.0,
+      "min": 2455,
+      "max": 7883
+    },
+    {
+      "hari": "Minggu",
+      "n": 52,
+      "mean": 3125.73,
+      "std": 422.49,
+      "median": 3047.5,
+      "min": 2362,
+      "max": 4132
+    }
+  ],
+  "seasonal_component_7days": {
+    "Rabu": 432.27,
+    "Kamis": 358.94,
+    "Jumat": 247.52,
+    "Sabtu": -842.44,
+    "Minggu": -921.9,
+    "Senin": 248.51,
+    "Selasa": 477.1
+  },
+  "stationarity": {
+    "level": {
+      "n": 365,
+      "adf_stat": -2.4568,
+      "adf_pvalue": 0.126331,
+      "adf_lags": 13,
+      "adf_crit_5pct": -2.8698,
+      "kpss_stat": 1.0093,
+      "kpss_pvalue": 0.01,
+      "kpss_lags": 6,
+      "kpss_crit_5pct": 0.463
+    },
+    "diff1": {
+      "n": 364,
+      "adf_stat": -9.4728,
+      "adf_pvalue": 0.0,
+      "adf_lags": 12,
+      "adf_crit_5pct": -2.8698,
+      "kpss_stat": 0.2098,
+      "kpss_pvalue": 0.1,
+      "kpss_lags": 137,
+      "kpss_crit_5pct": 0.463
+    },
+    "seasonal_diff7": {
+      "n": 358,
+      "adf_stat": -6.2937,
+      "adf_pvalue": 0.0,
+      "adf_lags": 14,
+      "adf_crit_5pct": -2.87,
+      "kpss_stat": 0.0248,
+      "kpss_pvalue": 0.1,
+      "kpss_lags": 5,
+      "kpss_crit_5pct": 0.463
+    },
+    "both_d1_D1": {
+      "n": 357,
+      "adf_stat": -8.441,
+      "adf_pvalue": 0.0,
+      "adf_lags": 17,
+      "adf_crit_5pct": -2.8701,
+      "kpss_stat": 0.2393,
+      "kpss_pvalue": 0.1,
+      "kpss_lags": 102,
+      "kpss_crit_5pct": 0.463
+    }
+  },
+  "acf_pacf": {
+    "level_acf_lags": {
+      "1": 0.4955,
+      "2": 0.0947,
+      "7": 0.4678,
+      "14": 0.4094,
+      "21": 0.3787,
+      "28": 0.3341
+    },
+    "level_pacf_lags": {
+      "1": 0.4955,
+      "2": -0.1999,
+      "7": 0.254,
+      "14": 0.1455,
+      "21": 0.1,
+      "28": 0.077
+    },
+    "diff1_acf_lags": {
+      "1": -0.1005,
+      "2": -0.3297,
+      "7": 0.3504,
+      "14": 0.3182,
+      "21": 0.311,
+      "28": 0.3169
+    },
+    "diff1_pacf_lags": {
+      "1": -0.1005,
+      "2": -0.3432,
+      "7": 0.029,
+      "14": 0.0319,
+      "21": 0.0503,
+      "28": 0.0711
+    }
+  },
+  "model_comparison": [
+    {
+      "model": "ARIMA(1,1,1)",
+      "family": "ARIMA",
+      "order": [
+        1,
+        1,
+        1
+      ],
+      "seasonal_order": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "converged": true,
+      "aic": 4831.49,
+      "bic": 4842.51,
+      "mape": 15.0,
+      "rmse": 645.65,
+      "mae": 524.44,
+      "ljung_box": {
+        "7": {
+          "stat": 57.5136,
+          "pvalue": 0.0
+        },
+        "14": {
+          "stat": 97.6244,
+          "pvalue": 0.0
+        },
+        "21": {
+          "stat": 136.3805,
+          "pvalue": 0.0
+        },
+        "28": {
+          "stat": 172.8224,
+          "pvalue": 0.0
+        }
+      },
+      "white_noise_pass": false
+    },
+    {
+      "model": "ARIMA(2,1,1)",
+      "family": "ARIMA",
+      "order": [
+        2,
+        1,
+        1
+      ],
+      "seasonal_order": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "converged": true,
+      "aic": 4812.04,
+      "bic": 4826.73,
+      "mape": 14.96,
+      "rmse": 642.81,
+      "mae": 524.7,
+      "ljung_box": {
+        "7": {
+          "stat": 25.5287,
+          "pvalue": 0.0006
+        },
+        "14": {
+          "stat": 47.9386,
+          "pvalue": 0.0
+        },
+        "21": {
+          "stat": 70.114,
+          "pvalue": 0.0
+        },
+        "28": {
+          "stat": 92.3994,
+          "pvalue": 0.0
+        }
+      },
+      "white_noise_pass": false
+    },
+    {
+      "model": "SARIMA(1,1,1)(0,1,1)₇",
+      "family": "SARIMA",
+      "order": [
+        1,
+        1,
+        1
+      ],
+      "seasonal_order": [
+        0,
+        1,
+        1,
+        7
+      ],
+      "converged": true,
+      "aic": 4643.75,
+      "bic": 4658.34,
+      "mape": 9.22,
+      "rmse": 436.35,
+      "mae": 342.08,
+      "ljung_box": {
+        "7": {
+          "stat": 6.6427,
+          "pvalue": 0.467
+        },
+        "14": {
+          "stat": 8.3742,
+          "pvalue": 0.8689
+        },
+        "21": {
+          "stat": 10.6221,
+          "pvalue": 0.9696
+        },
+        "28": {
+          "stat": 12.5091,
+          "pvalue": 0.9948
+        }
+      },
+      "white_noise_pass": true
+    },
+    {
+      "model": "SARIMA(1,1,1)(1,1,1)₇",
+      "family": "SARIMA",
+      "order": [
+        1,
+        1,
+        1
+      ],
+      "seasonal_order": [
+        1,
+        1,
+        1,
+        7
+      ],
+      "converged": true,
+      "aic": 4645.35,
+      "bic": 4663.6,
+      "mape": 9.2,
+      "rmse": 435.32,
+      "mae": 341.25,
+      "ljung_box": {
+        "7": {
+          "stat": 6.0327,
+          "pvalue": 0.5359
+        },
+        "14": {
+          "stat": 7.9908,
+          "pvalue": 0.8898
+        },
+        "21": {
+          "stat": 10.3336,
+          "pvalue": 0.9742
+        },
+        "28": {
+          "stat": 12.192,
+          "pvalue": 0.9958
+        }
+      },
+      "white_noise_pass": true
+    },
+    {
+      "model": "SARIMA(1,1,1)(1,0,1)₇",
+      "family": "SARIMA",
+      "order": [
+        1,
+        1,
+        1
+      ],
+      "seasonal_order": [
+        1,
+        0,
+        1,
+        7
+      ],
+      "converged": true,
+      "aic": 4753.19,
+      "bic": 4771.55,
+      "mape": 8.96,
+      "rmse": 418.46,
+      "mae": 332.58,
+      "ljung_box": {
+        "7": {
+          "stat": 7.0822,
+          "pvalue": 0.4204
+        },
+        "14": {
+          "stat": 7.7527,
+          "pvalue": 0.9018
+        },
+        "21": {
+          "stat": 8.6434,
+          "pvalue": 0.9918
+        },
+        "28": {
+          "stat": 9.5542,
+          "pvalue": 0.9995
+        }
+      },
+      "white_noise_pass": true
+    },
+    {
+      "model": "Holt-Winters Aditif",
+      "family": "Exponential Smoothing",
+      "order": null,
+      "seasonal_order": [
+        "add",
+        7
+      ],
+      "converged": true,
+      "aic": 3949.5,
+      "bic": 3989.94,
+      "mape": 8.41,
+      "rmse": 411.56,
+      "mae": 316.71,
+      "ljung_box": {
+        "7": {
+          "stat": 31.9434,
+          "pvalue": 0.0
+        },
+        "14": {
+          "stat": 32.9958,
+          "pvalue": 0.0029
+        },
+        "21": {
+          "stat": 33.4198,
+          "pvalue": 0.0418
+        },
+        "28": {
+          "stat": 34.8164,
+          "pvalue": 0.1753
+        }
+      },
+      "white_noise_pass": false,
+      "params_smoothing": {
+        "alpha": 0.2038,
+        "beta": 0.0,
+        "gamma": 0.0
+      }
+    },
+    {
+      "model": "Holt-Winters Multiplikatif",
+      "family": "Exponential Smoothing",
+      "order": null,
+      "seasonal_order": [
+        "mul",
+        7
+      ],
+      "converged": true,
+      "aic": 3945.51,
+      "bic": 3985.96,
+      "mape": 21.65,
+      "rmse": 1003.01,
+      "mae": 790.48,
+      "ljung_box": {
+        "7": {
+          "stat": 28.8767,
+          "pvalue": 0.0002
+        },
+        "14": {
+          "stat": 29.9442,
+          "pvalue": 0.0078
+        },
+        "21": {
+          "stat": 30.4386,
+          "pvalue": 0.0835
+        },
+        "28": {
+          "stat": 31.5558,
+          "pvalue": 0.293
+        }
+      },
+      "white_noise_pass": false,
+      "params_smoothing": {
+        "alpha": 0.644,
+        "beta": 0.0029,
+        "gamma": 0.0
+      }
+    }
+  ],
+  "best_model": {
+    "name": "SARIMA(1,1,1)(1,0,1)₇",
+    "parameters_train": [
+      {
+        "parameter": "ar.L1",
+        "coef": 0.4131,
+        "std_err": 0.0866,
+        "z_stat": 4.772,
+        "p_value": 2e-06,
+        "ci_lower": 0.2435,
+        "ci_upper": 0.5828
+      },
+      {
+        "parameter": "ma.L1",
+        "coef": -0.9432,
+        "std_err": 0.0326,
+        "z_stat": -28.939,
+        "p_value": 0.0,
+        "ci_lower": -1.0071,
+        "ci_upper": -0.8793
+      },
+      {
+        "parameter": "ar.S.L7",
+        "coef": 1.0,
+        "std_err": 0.0001,
+        "z_stat": 14759.621,
+        "p_value": 0.0,
+        "ci_lower": 0.9999,
+        "ci_upper": 1.0001
+      },
+      {
+        "parameter": "ma.S.L7",
+        "coef": -0.9974,
+        "std_err": 0.0104,
+        "z_stat": -96.228,
+        "p_value": 0.0,
+        "ci_lower": -1.0178,
+        "ci_upper": -0.9771
+      },
+      {
+        "parameter": "sigma2",
+        "coef": 642505.4402,
+        "std_err": 0.0,
+        "z_stat": 35691852251367.31,
+        "p_value": 0.0,
+        "ci_lower": 642505.4402,
+        "ci_upper": 642505.4402
+      }
+    ],
+    "diagnostics_train": {
+      "n_resid_eval": 282,
+      "resid_mean": -3.73,
+      "resid_std": 828.41,
+      "jarque_bera_stat": 341534.64,
+      "jarque_bera_pvalue": 0.0,
+      "ljung_box": {
+        "7": {
+          "stat": 7.0822,
+          "pvalue": 0.4204
+        },
+        "14": {
+          "stat": 7.7527,
+          "pvalue": 0.9018
+        },
+        "21": {
+          "stat": 8.6434,
+          "pvalue": 0.9918
+        },
+        "28": {
+          "stat": 9.5542,
+          "pvalue": 0.9995
+        }
+      }
+    },
+    "parameters_full_365": [
+      {
+        "parameter": "ar.L1",
+        "coef": 0.4988,
+        "std_err": 0.0173,
+        "z_stat": 28.804,
+        "p_value": 0.0,
+        "ci_lower": 0.4648,
+        "ci_upper": 0.5327
+      },
+      {
+        "parameter": "ma.L1",
+        "coef": -0.9951,
+        "std_err": 0.0268,
+        "z_stat": -37.168,
+        "p_value": 0.0,
+        "ci_lower": -1.0476,
+        "ci_upper": -0.9427
+      },
+      {
+        "parameter": "ar.S.L7",
+        "coef": 1.0,
+        "std_err": 0.0002,
+        "z_stat": 5183.879,
+        "p_value": 0.0,
+        "ci_lower": 0.9996,
+        "ci_upper": 1.0004
+      },
+      {
+        "parameter": "ma.S.L7",
+        "coef": -0.9981,
+        "std_err": 0.0412,
+        "z_stat": -24.244,
+        "p_value": 0.0,
+        "ci_lower": -1.0788,
+        "ci_upper": -0.9174
+      },
+      {
+        "parameter": "sigma2",
+        "coef": 506957.9839,
+        "std_err": 0.0,
+        "z_stat": 5717673291121.698,
+        "p_value": 0.0,
+        "ci_lower": 506957.9839,
+        "ci_upper": 506957.9839
+      }
+    ],
+    "full_aic": 5880.01,
+    "full_bic": 5899.49,
+    "forecast_14_days_2026": [
+      {
+        "date": "2026-01-01",
+        "hari": "Kamis",
+        "forecast": 3786.3,
+        "ci_lower": 2377.0,
+        "ci_upper": 5195.5
+      },
+      {
+        "date": "2026-01-02",
+        "hari": "Jumat",
+        "forecast": 3834.1,
+        "ci_lower": 2254.2,
+        "ci_upper": 5414.0
+      },
+      {
+        "date": "2026-01-03",
+        "hari": "Sabtu",
+        "forecast": 2865.4,
+        "ci_lower": 1243.3,
+        "ci_upper": 4487.5
+      },
+      {
+        "date": "2026-01-04",
+        "hari": "Minggu",
+        "forecast": 2824.4,
+        "ci_lower": 1190.7,
+        "ci_upper": 4458.1
+      },
+      {
+        "date": "2026-01-05",
+        "hari": "Senin",
+        "forecast": 3948.1,
+        "ci_lower": 2310.8,
+        "ci_upper": 5585.3
+      },
+      {
+        "date": "2026-01-06",
+        "hari": "Selasa",
+        "forecast": 4145.7,
+        "ci_lower": 2507.1,
+        "ci_upper": 5784.2
+      },
+      {
+        "date": "2026-01-07",
+        "hari": "Rabu",
+        "forecast": 4117.5,
+        "ci_lower": 2478.4,
+        "ci_upper": 5756.6
+      },
+      {
+        "date": "2026-01-08",
+        "hari": "Kamis",
+        "forecast": 4076.6,
+        "ci_lower": 2436.5,
+        "ci_upper": 5716.7
+      },
+      {
+        "date": "2026-01-09",
+        "hari": "Jumat",
+        "forecast": 3973.2,
+        "ci_lower": 2332.7,
+        "ci_upper": 5613.7
+      },
+      {
+        "date": "2026-01-10",
+        "hari": "Sabtu",
+        "forecast": 2929.1,
+        "ci_lower": 1288.4,
+        "ci_upper": 4569.9
+      },
+      {
+        "date": "2026-01-11",
+        "hari": "Minggu",
+        "forecast": 2850.5,
+        "ci_lower": 1209.6,
+        "ci_upper": 4491.4
+      },
+      {
+        "date": "2026-01-12",
+        "hari": "Senin",
+        "forecast": 3955.4,
+        "ci_lower": 2314.4,
+        "ci_upper": 5596.5
+      },
+      {
+        "date": "2026-01-13",
+        "hari": "Selasa",
+        "forecast": 4143.7,
+        "ci_lower": 2502.4,
+        "ci_upper": 5784.9
+      },
+      {
+        "date": "2026-01-14",
+        "hari": "Rabu",
+        "forecast": 4110.8,
+        "ci_lower": 2469.4,
+        "ci_upper": 5752.2
+      }
+    ]
+  }
+}
